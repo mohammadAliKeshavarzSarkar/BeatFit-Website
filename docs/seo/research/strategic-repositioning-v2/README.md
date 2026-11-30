@@ -1,8 +1,8 @@
 # BeatFit strategic SEO repositioning V2
 
-**Program:** BF-SEO-V2. **Charter revision:** 1.0.0-proposed, 2026-11-30. **Source main:** eef82ae4507695ce370df69cfac488eef85ac3fc. **State:** PLAN_PREPARED / OWNER_REVIEW_PENDING. **Authority:** documentation and research only; no production implementation.
+**Program:** BF-SEO-V2. **Charter revision:** 1.0.0-proposed, 2026-11-30. **Source main:** eef82ae4507695ce370df69cfac488eef85ac3fc. **State:** RESEARCH_IN_PROGRESS. **Authority:** documentation and research only; no production implementation.
 
-The owner has approved the direction of a club-first training-analysis positioning and requested a complete roadmap before starting phase research. Exact Persian keywords, category names and copy are deliberately not approved. Primary buyer: club owners/managers; coaches as adoption enablers; athletes as end users. Market: Persian-language search with Iran as target geography, not an assumption about capture location.
+The owner has approved the direction of a club-first training-analysis positioning and requested a complete roadmap before starting phase research. Exact Persian keywords, category names and copy are deliberately not approved. Primary buyer: club owners/managers; coaches as adoption enablers; athletes as end users. Market: Iran only; Persian (fa-IR) is the exclusive SEO target language. Iranian club owners/managers are primary. International market research is strategic reference only; foreign search data must not substitute for Iran-specific evidence. Target geography is not an assumption about capture location.
 
 ## Mission
 Move from a measurement-led product narrative to a connected training experience: data collection, monitoring, analysis, understanding and informed human decisions. Heart-rate monitoring and wearables remain core technical/educational foundations. The candidate market vision باشگاه هوشمند, descriptors سیستم تحلیل تمرین, سیستم هوشمند پایش و تحلیل تمرین, and equipment terms تجهیزات هوشمند ورزشی are research hypotheses. Do not imply full club automation, medical diagnosis, automatic coaching, AI, hardware interoperability, guaranteed retention or fitness outcomes without evidence.
@@ -19,3 +19,7 @@ Each future phase gets its own numbered directory, README, machine-readable evid
 
 ## Historical continuity
 V1 phase 13 contains 1,024 records; phases 15/16 and image batch 10 merged (#65, #66, #75). Preserve all old documents. Pause the planned V1 phase 17 commercial-copy sequence pending V2 positioning/page-ownership review; prior recommendations remain historical proposals rather than rejected facts or deployed changes. The V2 scope includes a future handoff and measurement plan, not implementation or actual post-deployment results.
+
+## Current checkpoint — 2026-11-30
+
+V2-00 research scope accepted through owner direction to continue. [V2-01.01 product inventory](01-product-truth/README.md) review-ready; operational proof remains outstanding. Next 01.02 metric and analysis evidence. No production approval.
