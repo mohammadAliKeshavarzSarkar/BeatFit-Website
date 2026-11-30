@@ -1,5 +1,7 @@
 # BeatFit — Homepage SEO title | Management decision brief
 
+**Management meeting:** [Read the concise title and keyword shortlist first](homepage-title-keyword-shortlist.md). It adds T15–T16, 36 prioritized research candidates and direct original-source rationale; this document preserves all previous title options.
+
 **Decision ID:** V2-01.01-TITLE-01 (new title-field review; separate from CMP-01-01-001 category descriptor).  
 **Date:** 2026-11-30. **Status:** PENDING_OWNER_SELECTION.  
 **Market:** Iran only. **SEO language:** Persian (fa-IR). **Primary buyer:** Iranian sports club owners and managers.  
