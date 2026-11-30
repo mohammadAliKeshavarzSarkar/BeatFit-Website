@@ -14,3 +14,6 @@ product-inventory-01-01.csv, role-workflows-01-01.csv, source-manifest-01-01.csv
 ## Before/after review supplement
 
 See [comparison-01-01.csv](comparison-01-01.csv) for nine exact current source fields and proposed wording/retain decisions. All are provisional, with no demand, claim or deployment approval. The current website source and historical keyword proposals remain separate baselines. The mandatory comparison policy applies to all future steps.
+
+## Owner selection checkpoint
+[Full version review](version-review-01-01.md) and [owner decisions](owner-decisions-01-01.csv) contain nine independent choices across six complete textual context groups. All choices pending. Next step paused. No production changes.
