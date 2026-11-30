@@ -453,3 +453,9 @@ Every new work session will append an entry with exact revision, findings, test 
 - Confirmed #42, #44 and #45 merged, #43 open and conflicting. Detected lost emitter imports, obsolete browser URL, documentation merge debris and stale keyword inventory. Reconciled all four PRs on a new review branch, including demo metadata and browser QA, source registry and no-JS fallback improvements.
 - Preserved 113 keyword candidates, 13 distinct public paths and previous snapshots; eight rows now map to /blog/training-load. Search Console query metrics remain unverified.
 - See [integrated release review](../verification/2026-11-24-integrated-release-review.md) for current CI and remaining deployment gates. No production deployment or Search Console action performed.
+
+## BF-SEO-V2-RUN-000 — 2026-11-30 — Roadmap preparation
+
+- Pinned main eef82ae4507695ce370df69cfac488eef85ac3fc; checked merged #65, #66, #75 and master keyword blob.
+- Created [V2 charter and research roadmap](../research/strategic-repositioning-v2/README.md) with 20 phases and 80 planned steps, evidence rules, transition and tracking. Consulted original Google methodology documentation.
+- No V2 empirical research phase completed, no keyword selection, production edits, build or deployment, account submissions or private data exports. Next: owner roadmap review then V2-01.
