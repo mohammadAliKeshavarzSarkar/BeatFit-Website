@@ -22,5 +22,8 @@ Decision checkpoints:
 - G5 content/technical readiness (V2-15/16/17): approved claims, source-bound proposals, image/accessibility and regression checks.
 - G6 final handoff (V2-18/19): baseline availability, release risk, owner approval, separate authorization needed for implementation.
 
+## Mandatory comparison gate
+Every decision-bearing step must provide exact current and proposed wording/decision, pinned baseline kind and source, alternatives where useful, reason, audience, evidence, remaining gates, disposition and status. Follow [comparison-policy.md](comparison-policy.md). No-change steps must explain why no comparison is applicable. This is an additional step acceptance gate, not production approval.
+
 ## Release boundary
 Research PRs only in docs/seo. No code, content, route, metadata, asset, redirect, DNS, deployment, GSC submission or analytics configuration changes. After handoff: separately approved implementation PRs, tests, staged release, live verification and measured outcomes. Baseline gaps and rollback triggers defined before release. Track qualified club demo/inquiry metrics only if funnel and tracking are verified; no implied actual lead delivery. Ranking #1 is a goal, not a guarantee. No public exposure of restricted customer data.
