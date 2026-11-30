@@ -1,0 +1,17 @@
+# Batch 08 — Decorative images and accessibility
+
+Date: 2026-11-30. Source main 659f11f4acd4db27d8e1f8691d9dcdaf577d3627. PR #72 merged and prior audit files present. Scope: targeted source review of 19 image/accessibility patterns, public SVG path inventory (22), favicon pixel inspection. Not a full WCAG conformance assessment or rendered browser audit. No production changes.
+
+## Critical follow-up
+Shared OG image is still Polar Club: SHA ab841e2d509d00982b3214b62b80ffa60ddd353c unchanged. Batch 07 replacement is P0. No claim about current live deployment.
+
+## Decisions
+Decorative images use alt=""; named home links keep logo alt empty; decorative inline SVGs use aria-hidden, not arbitrary keyword ALT. Functional controls need accessible names and visible focus. Informative screenshots need a verified description; complex graphs require meaningful textual equivalents. Do not add duplicate descriptions or keywords to icon assets. CSS wallpaper is decorative, not an img. Favicon visually inspected, lime brand symbol; verify actual dimensions, small-size rendering and brand approval. Prior 65 distinct reviewed raster blobs plus favicon = 66 (verify exact set in master phase).
+
+## Findings
+Product sports marquee hides captions with aria-hidden on entire parent, duplicates two groups and loops continuously (18/36 seconds); reduced-motion CSS disables animation but labels still hidden. Provide one equivalent list from approved activity data outside aria-hidden, correct mismatched sports imagery per batch 02, and assess pause/stop requirement for moving content. Existing sr-only utility available; visible alternative preferable where useful. Persona tabs always selected=false, removed when detail mounted; panel aria-labelledby can reference missing tab. Review choice-button or persistent tab semantics, focus transfer and return; do not change design by default. Optional step ALT fallback masks undecided image roles. HomeIntro is a noninteractive animation announced as modal dialog and nested image; reduced-motion gate exists; review semantics and fail-open behavior. CoachTools CSS hides secondary details, but CTA remains mounted in each card: test actual focus during animations, offstage cards and nested controls. No assertion of observed keyboard failure. Resources thumbnails remain decorative if titled links equivalent. Footer placeholder links are separate functional issue, not missing ALT. Existing icons and path illustrations with equivalent text remain decorative.
+
+## Developer acceptance
+Use browser keyboard traversal and accessibility tree, desktop/mobile RTL, reduced-motion and normal settings; inspect static and hydrated image ALT, link/button names and hidden content, including animations in progress. Check focus entry/return, no hidden focus targets, no duplicate screen-reader announcements, complex chart values available without color, no motion blocking content. Test with failed intro asset and JS load where feasible; preserve fail-open access. Run automated accessibility checks plus manual screen reader review; document results, not just scores. No browser, screen reader, build or live crawl tests performed here. Public legacy icons listed by path/hash only; no exhaustive reference scan or SVG raster inspection. All prior product and scientific approval gates remain.
+
+Next: duplicate and filename/reference audit, then master image dictionary.
