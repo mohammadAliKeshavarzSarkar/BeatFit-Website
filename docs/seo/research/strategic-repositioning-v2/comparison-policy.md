@@ -1,0 +1,15 @@
+# Mandatory before/after comparison contract
+
+Owner instruction 2026-11-30: every research step with a decision must show current items, words and sentences alongside the proposed new ones. Applies to V2-00 through V2-19, not only copywriting. Iran-only market; Persian SEO; documentation in English with original Persian preserved.
+
+## Evidence and record rules
+- Record exact current source text, stable V1 raw query/ID, prior proposed text or existing decision, with baseline_kind CURRENT_SOURCE, V1_RECORD, PRIOR_PROPOSAL, NEW_NO_BASELINE, or UNKNOWN. Never represent a prior proposal as deployed wording. Source main is not proof of live deployment.
+- Pin path/blob/field or exact keyword ID and revision. Preserve Unicode spelling, punctuation and half-spaces. If no existing equivalent, leave current text empty and mark NEW_NO_BASELINE; if unavailable, mark UNKNOWN and hold any replacement. No invented old wording.
+- Show proposed Persian wording, credible alternatives where useful, audience, reason, evidence, product/intent/demand gates and decision status. For a non-text decision compare current vs proposed ownership, priority, workflow or policy with the same provenance. For research steps with no decisions record NO_CHANGE / no comparison applicable and why; never fabricate differences.
+- Dispositions: RETAIN, REPLACE_CANDIDATE, EXPAND, PROMOTE, DEMOTE, REASSIGN, HOLD, INTRODUCE, MONITOR. RETAIN is meaningful; heart-rate terms remain protected in appropriate contexts. No destructive replacement of V1 raw query IDs. Keyword discovery candidates are not measured search demand.
+- Status: PROPOSED, REVIEW_READY, APPROVED_RESEARCH, REJECTED, HOLD, SUPERSEDED. Approval of research/wording is not approval to implement. Unknown product or Iran search evidence remains explicit. Preserve earlier decisions and supersession links; do not silently rewrite history.
+- Every decision-bearing step publishes a step-scoped comparison CSV and readable before/after table in the step report and user-facing review. Include exact text for each changed field, not just representative samples in the repository. For large sets present a manageable summary in conversation and link the complete register. A comparison is required before step acceptance, not a substitute for other gates.
+- At V2-13 link decisions to stable keyword IDs; at V2-15 link exact source fields; at V2-19 consolidate accepted proposals with source drift checks, tests and rollback. No implementation in research.
+
+## Initial application
+[Step 01.01 comparison register](01-product-truth/comparison-01-01.csv) compares nine exact current source fields with provisional options or retain decisions. It is a bounded illustrative supplement to the inventory, not final positioning, a full page rewrite, a search demand result, or an approval. All 9 entries PROPOSED. Product evidence and local search validation pending. All other inventory decisions retain their original evidence and review gates; no claim changed in source.
