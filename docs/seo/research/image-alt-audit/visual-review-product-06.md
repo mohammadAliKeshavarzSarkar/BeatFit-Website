@@ -1,0 +1,16 @@
+# Visual review — batch 06 product and hardware
+
+Date: 2026-11-30. Source main 48d6379a8af6874975c8da4aff0422981206cba9. PR #70 merged; all five previous visual batch registers and coach/athlete placement files verified in main. Scope: both product-directory raster files, three live-class candidates, one sensor-comparison figure and six selected legacy assets. Twelve raster paths fetched and visually inspected this batch; eleven new distinct blobs plus one reverified blue-ring sensor. Three additional rows carry forward the dual-sensor image and two exact blue-ring aliases. Prior five CSVs contain 50 distinct image hashes, giving 61 after these eleven new hashes. Not an exhaustive visual review of all legacy files.
+
+## Findings
+- Home experience ALT calls blue-ring wearable green and wristband. Use safe generic blue-ring ALT until owner confirms arm model. Existing three exact aliases remain unchanged. Prefer a shared product directory for future approved canonical path; proposed name is not a live URL. Dual-sensor athlete image is candidate for gym plural wearable card.
+- class-live-dashboard is referenced in trainingHistory.ts, not a live dashboard: history and intensity chart plus six labeled zones, and a green-ring wearable with textile strap distinct from blue-ring asset. Verify device design and actual zone model. Some marketing illustrations show five zones; six in this screenshot. Do not infer a universal zone scheme or supported hardware from a mockup.
+- Sensor-comparison body figure shows watch, arm sensor and chest strap with conceptual metrics. No smartwatch product or compatibility claim, no accuracy or performance guarantee. Check product branding and label consistency.
+- Live-class images show conceptual scenes; no current placement confirmed. Forearm positioning in artwork needs owner review; live-display shows treadmill athlete, not display. No inferred capacity or real live measurements.
+- Legacy Cart1 and athlete-training-01 show smartwatch; Cart2 and athlete-training-02 show runner without visible sensors. Similar pairs differ in Git hashes; no deduplication without crop/size verification. dashboard is a conceptual UI; mockup2 shows club manager with live session controls and is candidate for gym panel after product/privacy review.
+- Confirm screenshot demo data and identities before use. Product terminology dictionary proposed editorial standard; not a verified specification or new devices page approval.
+
+## Provenance and limitations
+Source home.ts 58d1dd4bbd81b092015b48588fcabe400bb77444; gym.ts c18077efaefc05631c05ac627438f571a3a30efa; athlete.ts 9da3037ad8eb84278d8cfb2052e503b4a6e908cc; trainingHistory.ts 3830fe718c80e113e3294a26e4f591c72861b7cf; heartRateSensorComparison.ts e80636661721942b05a799a3561c005ad1b1de44. Unconfirmed placements are inventory only; do not equate search-index absence with unused assets. No actual filename changes, deletions, ALT edits, routes, live crawl or rendered accessibility checks. Remaining dated legacy assets and other article figures are for later batches.
+
+Next: blog and resource image review, including inline figures/captions and metadata; then decorative, duplicates and master dictionary.
