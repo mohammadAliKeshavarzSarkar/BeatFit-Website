@@ -27,3 +27,6 @@ Every decision-bearing step must provide exact current and proposed wording/deci
 
 ## Release boundary
 Research PRs only in docs/seo. No code, content, route, metadata, asset, redirect, DNS, deployment, GSC submission or analytics configuration changes. After handoff: separately approved implementation PRs, tests, staged release, live verification and measured outcomes. Baseline gaps and rollback triggers defined before release. Track qualified club demo/inquiry metrics only if funnel and tracking are verified; no implied actual lead delivery. Ranking #1 is a goal, not a guarantee. No public exposure of restricted customer data.
+
+## Explicit owner selection gate
+Full section-context A/B comparison and explicit owner decisions or deferrals are required before the next step, per [comparison policy](comparison-policy.md). No implied approval from merging a research PR. Product and Iran-specific search validation remain separate.

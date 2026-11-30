@@ -25,3 +25,6 @@ V1 phase 13 contains 1,024 records; phases 15/16 and image batch 10 merged (#65,
 ## Current checkpoint — 2026-11-30
 
 V2-00 research scope accepted through owner direction to continue. [V2-01.01 product inventory](01-product-truth/README.md) review-ready; operational proof remains outstanding. Next 01.02 metric and analysis evidence. No production approval.
+
+## Current owner review hold
+[V2-01.01 full version review](01-product-truth/version-review-01-01.md): nine pending independent choices. V2-01.02 must not begin until owner selections or explicit deferrals and permission to progress.
