@@ -10,3 +10,7 @@ Existing home.product.title already says فقط ضربان را نبینید. ت
 
 ## Outputs and next gate
 product-inventory-01-01.csv, role-workflows-01-01.csv, source-manifest-01-01.csv, evidence-request-01-01.md. These are intermediate step artifacts; capability-register.csv, metric-definition-register.csv, claim-evidence-matrix.csv and product-boundaries.md will be consolidated as remaining V2-01 steps are performed. Step 01.01 REVIEW_READY with explicit operational evidence gaps; phase V2-01 IN_PROGRESS. Do not approve a final category or keyword. Next 01.02: trace metric and analysis definitions, prioritizing product-owner documents and actual approved app screens. Preserve prior 1,024 keywords and image dictionary. No production changes.
+
+## Before/after review supplement
+
+See [comparison-01-01.csv](comparison-01-01.csv) for nine exact current source fields and proposed wording/retain decisions. All are provisional, with no demand, claim or deployment approval. The current website source and historical keyword proposals remain separate baselines. The mandatory comparison policy applies to all future steps.
