@@ -49,6 +49,9 @@ An approved scope is not permission to deploy; a source observation is not a com
 | BF-SEO-D033 | 2026-11-21 | Clarify homepage brand category in SEO title/meta and keep emotional H1 unchanged | MERGED — [PR #20](https://github.com/mohammadAliKeshavarzSarkar/BeatFit-Website/pull/20) | Real CI 44884239038 and pinned 44884358962 PASS including 254 checks, new meta/OG, preserved H1 and /gym; actual deployment and search impact unverified |
 | BF-SEO-D034 | 2026-11-21 | Distinguish /gym's commercial system intent from the gym HR technology article | NEXT QUALITATIVE REVIEW | Current source topics overlap; do not force title changes or create duplicate URLs without actual query-page and editorial evidence |
 
+| BF-SEO-V2-D001 | 2026-11-30 | Club-first training-analysis direction and separate V2 roadmap | APPROVED DIRECTION / PLAN REVIEW PENDING | Owner requests research plan only; category terms are hypotheses, no implementation. [V2 charter](../research/strategic-repositioning-v2/README.md) |
+| BF-SEO-V2-D002 | 2026-11-30 | Preserve V1 and pause original Phase 17 pending revalidation | PROPOSED WORKFLOW | Immutable original keyword IDs and proposals; V2 crosswalk and evidence gates before reassignment |
+
 ## Future decision record standard
 
 For every important change, record exact evidence references, affected URLs/templates, alternatives including no change, implementation/release authority, business value, risk, dependent decisions, acceptance tests, rollback, responsible reviewer and review date.

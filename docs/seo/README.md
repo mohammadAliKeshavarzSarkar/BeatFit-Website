@@ -27,6 +27,12 @@ Merged recent work includes ASCII blog link integrity (#39), URL-identity audit 
 - Phase 03: 66 candidate queries, 15 source records, 22 Google capture seeds; direct Autocomplete access blocked for two seeds, no captured Google suggestions or measured demand. See the phase report for acceptance limitations.
 - Future research goes in the numbered phase folders. Historical keyword inventories remain unchanged; no website implementation is authorized by these records.
 
+## Strategic SEO repositioning V2 — 2026-11-30
+
+- [Club-first V2 research program](research/strategic-repositioning-v2/README.md): 20 phases, 80 steps, evidence and approval gates, V1 transition policy.
+- [Full phase roadmap](research/strategic-repositioning-v2/phase-roadmap.md) and [phase tracker](research/strategic-repositioning-v2/phase-register.csv).
+- Strategic direction approved for planning; exact terms remain hypotheses. V1 phases 15/16 and image audit merged as documentation; V1 phase 17 paused pending V2 review. No production changes authorized. Next: V2-01 product truth after roadmap review.
+
 ## Documentation index
 
 | Area | Document | Purpose |
